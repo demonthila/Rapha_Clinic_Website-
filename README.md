@@ -19,3 +19,16 @@ To test the contact form locally, use `php -S localhost:8000` instead.
 ## Deploy
 
 Upload everything in this folder to `public_html` on the cPanel hosting.
+
+## Wording rules (AHPRA advertising)
+
+Do not promise results. Avoid phrases such as:
+
+- Guaranteed pain relief / permanent pain relief
+- 100% recovery / fast recovery guaranteed
+- Best physiotherapist in Melbourne (or any "best", "leading", "number one")
+- Completely eliminate your pain
+- Successful treatment every time
+- Patient testimonials about clinical care
+
+Use softer wording instead: "aims to", "may help", "support your recovery", "help you return to…".
