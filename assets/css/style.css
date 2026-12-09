@@ -345,3 +345,19 @@ h1,h2,h3,h4,p{margin:0}
   .js [data-reveal]{opacity:1;transform:none}
 }
 .accent-light{color:#A8DCC4}
+
+/* ---------- Dec 2026 client updates ---------- */
+.hero__tagline{margin:0 0 18px;text-align:center;font-size:15px;font-weight:600;letter-spacing:.02em;color:var(--green)}
+.page-hero__logo{display:block;height:40px;width:auto;margin:0 auto 14px}
+.page-hero__card .hero__tagline{margin-bottom:28px}
+.help__grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.help-card__img{aspect-ratio:4/3}
+.steps__media img,.meet__photo img{width:100%;height:100%;object-fit:cover}
+.svc-row--long{align-items:start}
+.svc-row--long .svc-row__media{position:sticky;top:110px}
+.svc-sub{font-size:20px;font-weight:600;letter-spacing:-.3px;margin:28px 0 10px}
+.ticks{list-style:none;margin:0 0 20px;padding:0;display:flex;flex-direction:column;gap:8px;color:var(--ink-2);font-size:17px;line-height:1.6}
+.ticks li{position:relative;padding-left:26px}
+.ticks li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:7px;border-left:2px solid var(--green);border-bottom:2px solid var(--green);transform:rotate(-45deg)}
+.site-footer__brand .tagline{margin-top:12px;font-weight:600;color:var(--green)}
+@media (max-width:991px){.svc-row--long .svc-row__media{position:static}}

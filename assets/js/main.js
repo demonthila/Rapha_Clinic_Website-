@@ -60,7 +60,7 @@
           } else { throw new Error((res && res.error) || 'error'); }
         })
         .catch(function () {
-          status.textContent = 'Sorry, your message could not be sent right now. Please call 0450 119 053 or email connectraphaphysio@gmail.com.';
+          status.textContent = 'Sorry, your message could not be sent right now. Please SMS 0450 119 053 or email connectraphaphysio@gmail.com.';
           status.classList.add('is-err');
         })
         .finally(function () { btn.disabled = false; btn.textContent = 'Send enquiry'; });
